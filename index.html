@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr" class="scroll-smooth">
 <head>
@@ -101,17 +102,16 @@
        ========================================================= -->
   <header class="sticky top-0 z-50 bg-obsidian-900/95 backdrop-blur-md border-b border-champagne-500/20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <!-- Brand Logo (assets/logo.png with AW SVG fallback) -->
+      <!-- Brand Logo (assets/logo.* case-insensitive fallback with AW SVG fallback) -->
       <a href="#accueil" class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-full bg-obsidian-800 border border-champagne-500/50 flex items-center justify-center overflow-hidden shrink-0 shadow-sm relative">
           <!-- Fallback AW Monogram -->
           <span class="text-xs font-extrabold tracking-tight text-champagne-500">AW</span>
-          <!-- Local logo image: place your official logo at assets/logo.png -->
           <img
-            src="assets/logo.png"
+            data-smart-img="assets/logo"
+            data-exts="jpg,jpeg,png,webp"
             alt="Logo Auto École Walili"
             class="absolute inset-0 w-full h-full object-cover"
-            onerror="this.style.display='none'"
           />
         </div>
         <div class="leading-tight">
@@ -236,7 +236,7 @@
           </div>
         </div>
 
-        <!-- Right Visual Card (assets/hero.jpg) -->
+        <!-- Right Visual Card (assets/hero.*) -->
         <div class="lg:col-span-5">
           <div class="rounded-3xl p-2 bg-obsidian-800 border border-champagne-500/35 shadow-2xl">
             <div class="img-fallback-box h-72 sm:h-80 lg:h-96 rounded-2xl">
@@ -246,9 +246,9 @@
                 </div>
                 <span class="text-base font-extrabold text-white tracking-wide">AUTO ÉCOLE WALILI</span>
                 <span class="text-[11px] uppercase tracking-widest text-champagne-400 mt-1">Confiance • Maîtrise • Réussite</span>
-                <span class="text-xs text-neutral-400 mt-3">Image : <code class="text-champagne-300">assets/hero.jpg</code></span>
+                <span class="text-xs text-neutral-400 mt-3">Image : <code class="text-champagne-300">assets/hero.jpg / .png</code></span>
               </div>
-              <img src="assets/hero.jpg" alt="Groupe Auto École Walili" onerror="this.style.display='none'" />
+              <img data-smart-img="assets/hero" alt="Groupe Auto École Walili" />
             </div>
           </div>
         </div>
@@ -389,9 +389,9 @@
             <div class="img-fallback-box h-36 rounded-2xl mb-5">
               <div class="fallback-label">
                 <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Permis B</span>
-                <span class="text-[11px] text-neutral-300 mt-1">assets/voiture.jpg</span>
+                <span class="text-[11px] text-neutral-300 mt-1">assets/voiture.jpg / .png</span>
               </div>
-              <img src="assets/voiture.jpg" alt="Permis B Auto École Walili" onerror="this.style.display='none'" />
+              <img data-smart-img="assets/voiture" alt="Permis B Auto École Walili" />
             </div>
             <h3 class="text-xl font-extrabold text-obsidian-900">Permis B (Voiture)</h3>
             <p class="text-xs text-neutral-500 mt-1">La formule idéale pour démarrer votre code et votre conduite sereinement.</p>
@@ -420,9 +420,9 @@
             <div class="img-fallback-box h-36 rounded-2xl mb-5 border border-champagne-500/30">
               <div class="fallback-label">
                 <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Pack Complet B</span>
-                <span class="text-[11px] text-neutral-300 mt-1">assets/formation.jpg</span>
+                <span class="text-[11px] text-neutral-300 mt-1">assets/formation.jpg / .png</span>
               </div>
-              <img src="assets/formation.jpg" alt="Pack Complet B Auto École Walili" onerror="this.style.display='none'" />
+              <img data-smart-img="assets/formation" alt="Pack Complet B Auto École Walili" />
             </div>
             <h3 class="text-xl font-extrabold text-white">Pack Complet B</h3>
             <p class="text-xs text-neutral-300 mt-1">Préparation intensive code + conduite avec accompagnement complet jusqu'à l'examen.</p>
@@ -451,9 +451,9 @@
             <div class="img-fallback-box h-36 rounded-2xl mb-5">
               <div class="fallback-label">
                 <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">A1 / A / C / D / EC</span>
-                <span class="text-[11px] text-neutral-300 mt-1">assets/camion.jpg</span>
+                <span class="text-[11px] text-neutral-300 mt-1">assets/camion.jpg / .png</span>
               </div>
-              <img src="assets/camion.jpg" alt="Permis Moto et Poids Lourd Auto École Walili" onerror="this.style.display='none'" />
+              <img data-smart-img="assets/camion" alt="Permis Moto et Poids Lourd Auto École Walili" />
             </div>
             <h3 class="text-xl font-extrabold text-obsidian-900">A1, A, C, D &amp; EC</h3>
             <p class="text-xs text-neutral-500 mt-1">Formations moto et transport professionnel (poids lourd, autocar, remorque).</p>
@@ -604,9 +604,9 @@
           <div class="img-fallback-box h-52">
             <div class="fallback-label">
               <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Permis B</span>
-              <span class="text-xs text-neutral-300 mt-1">assets/voiture.jpg</span>
+              <span class="text-xs text-neutral-300 mt-1">assets/voiture.jpg / .png</span>
             </div>
-            <img src="assets/voiture.jpg" alt="Voiture Auto École Walili" onerror="this.style.display='none'" />
+            <img data-smart-img="assets/voiture" alt="Voiture Auto École Walili" />
           </div>
           <div class="p-4">
             <h3 class="text-sm font-bold text-obsidian-900">Voiture École (Permis B)</h3>
@@ -618,9 +618,9 @@
           <div class="img-fallback-box h-52">
             <div class="fallback-label">
               <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Code de la route</span>
-              <span class="text-xs text-neutral-300 mt-1">assets/formation.jpg</span>
+              <span class="text-xs text-neutral-300 mt-1">assets/formation.jpg / .png</span>
             </div>
-            <img src="assets/formation.jpg" alt="Salle de formation code" onerror="this.style.display='none'" />
+            <img data-smart-img="assets/formation" alt="Salle de formation code" />
           </div>
           <div class="p-4">
             <h3 class="text-sm font-bold text-obsidian-900">Salle de Formation</h3>
@@ -632,9 +632,9 @@
           <div class="img-fallback-box h-52">
             <div class="fallback-label">
               <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Permis A / A1</span>
-              <span class="text-xs text-neutral-300 mt-1">assets/moto.jpg</span>
+              <span class="text-xs text-neutral-300 mt-1">assets/moto.jpg / .png</span>
             </div>
-            <img src="assets/moto.jpg" alt="Moto Auto École Walili" onerror="this.style.display='none'" />
+            <img data-smart-img="assets/moto" alt="Moto Auto École Walili" />
           </div>
           <div class="p-4">
             <h3 class="text-sm font-bold text-obsidian-900">Moto École (A1 &amp; A)</h3>
@@ -646,9 +646,9 @@
           <div class="img-fallback-box h-52">
             <div class="fallback-label">
               <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Permis C / D / EC</span>
-              <span class="text-xs text-neutral-300 mt-1">assets/camion.jpg</span>
+              <span class="text-xs text-neutral-300 mt-1">assets/camion.jpg / .png</span>
             </div>
-            <img src="assets/camion.jpg" alt="Poids lourd Auto École Walili" onerror="this.style.display='none'" />
+            <img data-smart-img="assets/camion" alt="Poids lourd Auto École Walili" />
           </div>
           <div class="p-4">
             <h3 class="text-sm font-bold text-obsidian-900">Poids Lourd (C, D, EC)</h3>
@@ -1079,6 +1079,37 @@
        JAVASCRIPT LOGIC
        ========================================================= -->
   <script>
+    // 0. Smart Image Loader (case-insensitive extensions + filename)
+    document.querySelectorAll('img[data-smart-img]').forEach((img) => {
+      const base = img.dataset.smartImg;
+      const exts = (img.dataset.exts || 'jpg,jpeg,png,webp').split(',');
+      const candidates = [];
+
+      exts.forEach((ext) => {
+        const e = ext.trim();
+        candidates.push(`${base}.${e}`, `${base}.${e.toUpperCase()}`);
+      });
+      const upperBase = base.replace(/([^/]+)$/, (m) => m.toUpperCase());
+      if (upperBase !== base) {
+        exts.forEach((ext) => {
+          const e = ext.trim();
+          candidates.push(`${upperBase}.${e}`, `${upperBase}.${e.toUpperCase()}`);
+        });
+      }
+
+      let index = 0;
+      function tryNext() {
+        if (index >= candidates.length) {
+          img.style.display = 'none';
+          return;
+        }
+        img.src = candidates[index++];
+      }
+
+      img.addEventListener('error', tryNext);
+      tryNext();
+    });
+
     // 1. Mobile Menu Toggle
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
@@ -1371,3 +1402,5 @@
   </script>
 </body>
 </html>
+
+Ghadi t7t l-fichier index.html w 7dah dossier assets/ fih tswar (logo, hero, voiture, formation, moto, camion), w ghadi ykhdmo m3ak b-kull l-extensions o b-juj 7rouf.
