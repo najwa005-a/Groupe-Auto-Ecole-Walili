@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr" class="scroll-smooth">
 <head>
@@ -102,7 +101,7 @@
        ========================================================= -->
   <header class="sticky top-0 z-50 bg-obsidian-900/95 backdrop-blur-md border-b border-champagne-500/20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <!-- Brand Logo (assets/logo.* case-insensitive fallback with AW SVG fallback) -->
+      <!-- Brand Logo (assets/logo.* case-insensitive probe with AW fallback) -->
       <a href="#accueil" class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-full bg-obsidian-800 border border-champagne-500/50 flex items-center justify-center overflow-hidden shrink-0 shadow-sm relative">
           <!-- Fallback AW Monogram -->
@@ -487,48 +486,28 @@
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <!-- Step 1 -->
         <div class="relative bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 transition">
-          <div class="w-12 h-12 rounded-2xl dark-gradient text-champagne-400 font-extrabold text-lg flex items-center justify-center border border-champagne-500/40 mb-4 shadow-sm">
-            01
-          </div>
+          <div class="w-12 h-12 rounded-2xl dark-gradient text-champagne-400 font-extrabold text-lg flex items-center justify-center border border-champagne-500/40 mb-4 shadow-sm">01</div>
           <h3 class="text-lg font-extrabold text-obsidian-900">Inscription &amp; Dossier</h3>
-          <p class="text-sm text-neutral-600 mt-2 leading-relaxed">
-            Choix de votre agence, dépôt simplifié de votre dossier et planification de votre première séance.
-          </p>
+          <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Choix de votre agence, dépôt simplifié de votre dossier et planification de votre première séance.</p>
         </div>
 
-        <!-- Step 2 -->
         <div class="relative bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 transition">
-          <div class="w-12 h-12 rounded-2xl dark-gradient text-champagne-400 font-extrabold text-lg flex items-center justify-center border border-champagne-500/40 mb-4 shadow-sm">
-            02
-          </div>
+          <div class="w-12 h-12 rounded-2xl dark-gradient text-champagne-400 font-extrabold text-lg flex items-center justify-center border border-champagne-500/40 mb-4 shadow-sm">02</div>
           <h3 class="text-lg font-extrabold text-obsidian-900">Code de la route</h3>
-          <p class="text-sm text-neutral-600 mt-2 leading-relaxed">
-            Séances théoriques interactives sur le nouveau code et séries d'examen blanc pour être prêt à 100%.
-          </p>
+          <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Séances théoriques interactives sur le nouveau code et séries d'examen blanc pour être prêt à 100%.</p>
         </div>
 
-        <!-- Step 3 -->
         <div class="relative bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 transition">
-          <div class="w-12 h-12 rounded-2xl dark-gradient text-champagne-400 font-extrabold text-lg flex items-center justify-center border border-champagne-500/40 mb-4 shadow-sm">
-            03
-          </div>
+          <div class="w-12 h-12 rounded-2xl dark-gradient text-champagne-400 font-extrabold text-lg flex items-center justify-center border border-champagne-500/40 mb-4 shadow-sm">03</div>
           <h3 class="text-lg font-extrabold text-obsidian-900">Conduite pratique</h3>
-          <p class="text-sm text-neutral-600 mt-2 leading-relaxed">
-            Apprentissage progressif sur véhicules récents : circulation, créneaux, manœuvres et circuit d'examen.
-          </p>
+          <p class="text-sm text-neutral-600 mt-2 leading-relaxed">Apprentissage progressif sur véhicules récents : circulation, créneaux, manœuvres et circuit d'examen.</p>
         </div>
 
-        <!-- Step 4 -->
         <div class="relative dark-gradient text-white rounded-3xl p-6 border border-champagne-500/60 shadow-lg">
-          <div class="w-12 h-12 rounded-2xl gold-gradient text-obsidian-900 font-extrabold text-lg flex items-center justify-center mb-4 shadow-sm">
-            04
-          </div>
+          <div class="w-12 h-12 rounded-2xl gold-gradient text-obsidian-900 font-extrabold text-lg flex items-center justify-center mb-4 shadow-sm">04</div>
           <h3 class="text-lg font-extrabold text-white">Examen &amp; Permis</h3>
-          <p class="text-sm text-neutral-300 mt-2 leading-relaxed">
-            Accompagnement complet le jour J avec le véhicule de l'auto-école jusqu'à la réussite de votre permis.
-          </p>
+          <p class="text-sm text-neutral-300 mt-2 leading-relaxed">Accompagnement complet le jour J avec le véhicule de l'auto-école jusqu'à la réussite de votre permis.</p>
         </div>
       </div>
     </div>
@@ -546,18 +525,14 @@
       </div>
 
       <div class="bg-white rounded-3xl p-6 sm:p-8 border border-neutral-200 shadow-sm">
-        <!-- Counter & Progress Bar -->
         <div class="flex items-center justify-between gap-3 mb-3">
           <span class="text-xs font-bold uppercase tracking-wider text-neutral-500">Progression du dossier</span>
-          <span id="checklistCount" class="inline-flex items-center px-3 py-1 rounded-full bg-obsidian-900 text-champagne-400 text-xs font-extrabold">
-            0 / 5 prêts
-          </span>
+          <span id="checklistCount" class="inline-flex items-center px-3 py-1 rounded-full bg-obsidian-900 text-champagne-400 text-xs font-extrabold">0 / 5 prêts</span>
         </div>
         <div class="w-full h-2.5 bg-neutral-100 rounded-full overflow-hidden mb-6">
           <div id="checklistBar" class="h-full gold-gradient transition-all duration-300" style="width: 0%"></div>
         </div>
 
-        <!-- Checklist Items -->
         <div class="space-y-3" id="dossierChecklist">
           <label class="flex items-center gap-3.5 p-4 rounded-2xl bg-ivory border border-neutral-200 hover:border-champagne-500 cursor-pointer transition select-none">
             <input type="checkbox" class="dossier-check w-5 h-5 rounded accent-[#D4AF37] cursor-pointer shrink-0" />
@@ -671,37 +646,26 @@
       </div>
 
       <div class="bg-white rounded-3xl p-6 sm:p-8 border border-neutral-200 shadow-sm">
-        <!-- Active Quiz Container -->
         <div id="quizContent">
           <div class="flex items-center justify-between gap-3 mb-3">
             <span id="quizProgressText" class="text-xs font-bold uppercase tracking-wider text-neutral-500">Question 1 / 5</span>
-            <span id="quizScoreLive" class="inline-flex items-center px-3 py-1 rounded-full bg-obsidian-900 text-champagne-400 text-xs font-extrabold">
-              Score : 0
-            </span>
+            <span id="quizScoreLive" class="inline-flex items-center px-3 py-1 rounded-full bg-obsidian-900 text-champagne-400 text-xs font-extrabold">Score : 0</span>
           </div>
 
-          <!-- Progress Bar -->
           <div class="w-full h-2.5 bg-neutral-100 rounded-full overflow-hidden mb-6">
             <div id="quizProgressBar" class="h-full gold-gradient transition-all duration-300" style="width: 20%"></div>
           </div>
 
-          <!-- Question Text -->
           <h3 id="quizQuestion" class="text-lg sm:text-xl font-extrabold text-obsidian-900 leading-snug mb-5"></h3>
-
-          <!-- Options List -->
           <div id="quizOptions" class="space-y-3"></div>
-
-          <!-- Instant Color-Coded Feedback Box -->
           <div id="quizFeedback" class="hidden mt-5 p-4 rounded-2xl text-sm font-medium"></div>
 
-          <!-- Next Question Button -->
           <button id="quizNextBtn" type="button"
                   class="hidden mt-5 w-full py-3.5 rounded-2xl gold-gradient text-obsidian-900 font-extrabold text-sm shadow-md hover:brightness-105 transition">
             Question suivante →
           </button>
         </div>
 
-        <!-- Final Score Summary Card -->
         <div id="quizResult" class="hidden text-center py-4 space-y-5">
           <div class="w-20 h-20 rounded-full dark-gradient border-2 border-champagne-500/60 mx-auto flex items-center justify-center shadow-lg">
             <span id="finalScoreNum" class="text-2xl font-extrabold text-champagne-400">5/5</span>
@@ -713,9 +677,6 @@
           <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <a id="sendScoreWaBtn" href="#" target="_blank" rel="noopener"
                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-wa-500 hover:bg-wa-600 text-white font-bold text-sm shadow-md transition">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
-              </svg>
               Envoyer mon score sur WhatsApp
             </a>
             <button id="quizRestartBtn" type="button"
@@ -740,7 +701,6 @@
       </div>
 
       <div class="space-y-3" id="faqAccordion">
-        <!-- FAQ 1 -->
         <div class="bg-white rounded-2xl border border-neutral-200 overflow-hidden shadow-sm">
           <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 text-left font-bold text-sm sm:text-base text-obsidian-900 hover:bg-neutral-50 transition" aria-expanded="false">
             <span>Est-il possible de payer par tranches ?</span>
@@ -751,7 +711,6 @@
           </div>
         </div>
 
-        <!-- FAQ 2 -->
         <div class="bg-white rounded-2xl border border-neutral-200 overflow-hidden shadow-sm">
           <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 text-left font-bold text-sm sm:text-base text-obsidian-900 hover:bg-neutral-50 transition" aria-expanded="false">
             <span>Quelle est la durée moyenne de préparation ?</span>
@@ -762,7 +721,6 @@
           </div>
         </div>
 
-        <!-- FAQ 3 -->
         <div class="bg-white rounded-2xl border border-neutral-200 overflow-hidden shadow-sm">
           <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 text-left font-bold text-sm sm:text-base text-obsidian-900 hover:bg-neutral-50 transition" aria-expanded="false">
             <span>Puis-je choisir l'agence la plus proche parmi les 3 ?</span>
@@ -773,7 +731,6 @@
           </div>
         </div>
 
-        <!-- FAQ 4 -->
         <div class="bg-white rounded-2xl border border-neutral-200 overflow-hidden shadow-sm">
           <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 text-left font-bold text-sm sm:text-base text-obsidian-900 hover:bg-neutral-50 transition" aria-expanded="false">
             <span>Est-il possible de changer mon créneau de conduite ?</span>
@@ -784,7 +741,6 @@
           </div>
         </div>
 
-        <!-- FAQ 5 -->
         <div class="bg-white rounded-2xl border border-neutral-200 overflow-hidden shadow-sm">
           <button type="button" class="faq-toggle w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 text-left font-bold text-sm sm:text-base text-obsidian-900 hover:bg-neutral-50 transition" aria-expanded="false">
             <span>Avec quelle voiture vais-je passer l'examen pratique ?</span>
@@ -809,30 +765,20 @@
         <p class="text-sm sm:text-base text-neutral-600 mt-2">Découvrez les retours de nos élèves formés à Meknès, Zegotta et Jorf El Melha.</p>
       </div>
 
-      <!-- Highlighted 5.0 / 5 Card -->
       <div class="max-w-md mx-auto mb-10 dark-gradient text-white rounded-3xl p-6 sm:p-7 border border-champagne-500/45 shadow-xl text-center">
-        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-champagne-400 text-[11px] font-bold uppercase tracking-wider mb-3">
-          +200 avis vérifiés
-        </div>
-        <div class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white">
-          5.0 <span class="text-2xl text-neutral-400 font-bold">/ 5</span>
-        </div>
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-champagne-400 text-[11px] font-bold uppercase tracking-wider mb-3">+200 avis vérifiés</div>
+        <div class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white">5.0 <span class="text-2xl text-neutral-400 font-bold">/ 5</span></div>
         <div class="flex items-center justify-center gap-1 text-champagne-400 text-2xl mt-2" aria-label="5 étoiles sur 5">
           <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
         </div>
         <p class="text-xs text-neutral-300 mt-2">Note moyenne attribuée par nos candidats</p>
       </div>
 
-      <!-- 3 Testimonials -->
       <div class="grid md:grid-cols-3 gap-6">
         <article class="bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm flex flex-col justify-between">
           <div>
-            <div class="flex items-center gap-0.5 text-champagne-500 text-lg mb-3" aria-label="5 étoiles sur 5">
-              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-            </div>
-            <p class="text-sm text-obsidian-800 leading-relaxed italic">
-              « Très bonne expérience. Équipe sérieuse et bon accompagnement. Je recommande vivement ! »
-            </p>
+            <div class="flex items-center gap-0.5 text-champagne-500 text-lg mb-3" aria-label="5 étoiles sur 5">★★★★★</div>
+            <p class="text-sm text-obsidian-800 leading-relaxed italic">« Très bonne expérience. Équipe sérieuse et bon accompagnement. Je recommande vivement ! »</p>
           </div>
           <div class="flex items-center gap-3 mt-5 pt-4 border-t border-neutral-200">
             <div class="w-10 h-10 rounded-full bg-obsidian-900 text-champagne-400 font-extrabold text-sm flex items-center justify-center shrink-0">Y</div>
@@ -845,12 +791,8 @@
 
         <article class="bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm flex flex-col justify-between">
           <div>
-            <div class="flex items-center gap-0.5 text-champagne-500 text-lg mb-3" aria-label="5 étoiles sur 5">
-              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-            </div>
-            <p class="text-sm text-obsidian-800 leading-relaxed italic">
-              « Très satisfaite de ma formation à Mansour Chehdia. Explications claires et équipe à l'écoute. »
-            </p>
+            <div class="flex items-center gap-0.5 text-champagne-500 text-lg mb-3" aria-label="5 étoiles sur 5">★★★★★</div>
+            <p class="text-sm text-obsidian-800 leading-relaxed italic">« Très satisfaite de ma formation à Mansour Chehdia. Explications claires et équipe à l'écoute. »</p>
           </div>
           <div class="flex items-center gap-3 mt-5 pt-4 border-t border-neutral-200">
             <div class="w-10 h-10 rounded-full bg-obsidian-900 text-champagne-400 font-extrabold text-sm flex items-center justify-center shrink-0">S</div>
@@ -863,12 +805,8 @@
 
         <article class="bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm flex flex-col justify-between">
           <div>
-            <div class="flex items-center gap-0.5 text-champagne-500 text-lg mb-3" aria-label="5 étoiles sur 5">
-              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-            </div>
-            <p class="text-sm text-obsidian-800 leading-relaxed italic">
-              « Bonne préparation et très bon suivi. Devis gratuit rapide sur WhatsApp, merci à toute l'équipe ! »
-            </p>
+            <div class="flex items-center gap-0.5 text-champagne-500 text-lg mb-3" aria-label="5 étoiles sur 5">★★★★★</div>
+            <p class="text-sm text-obsidian-800 leading-relaxed italic">« Bonne préparation et très bon suivi. Devis gratuit rapide sur WhatsApp, merci à toute l'équipe ! »</p>
           </div>
           <div class="flex items-center gap-3 mt-5 pt-4 border-t border-neutral-200">
             <div class="w-10 h-10 rounded-full bg-obsidian-900 text-champagne-400 font-extrabold text-sm flex items-center justify-center shrink-0">O</div>
@@ -880,14 +818,9 @@
         </article>
       </div>
 
-      <!-- Google Review Button -->
       <div class="text-center mt-10">
-        <!-- Remplacez #google-avis par votre lien Google Business officiel -->
         <a href="#google-avis" target="_blank" rel="noopener"
            class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-obsidian-900 border border-champagne-500/60 text-sm font-bold shadow-sm hover:bg-obsidian-900 hover:text-champagne-400 hover:border-obsidian-900 transition">
-          <svg class="w-4 h-4 text-champagne-500" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
-          </svg>
           Laisser un avis sur Google
         </a>
       </div>
@@ -951,9 +884,6 @@
 
         <button type="submit"
                 class="w-full inline-flex items-center justify-center gap-2 py-4 rounded-2xl bg-wa-500 hover:bg-wa-600 text-white font-bold text-sm shadow-md transition">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
-          </svg>
           Envoyer ma demande sur WhatsApp
         </button>
       </form>
@@ -967,53 +897,20 @@
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <span class="text-xs font-bold uppercase tracking-widest text-champagne-600">Communauté</span>
       <h2 class="text-3xl font-extrabold text-obsidian-900 mt-2">Suivez-nous</h2>
-      <p class="text-sm text-neutral-600 mt-2 max-w-xl mx-auto">
-        Conseils code de la route, réussites de nos élèves et actualités de nos agences sur nos réseaux officiels.
-      </p>
+      <p class="text-sm text-neutral-600 mt-2 max-w-xl mx-auto">Conseils code de la route, réussites de nos élèves et actualités de nos agences sur nos réseaux officiels.</p>
 
       <div class="grid sm:grid-cols-3 gap-4 mt-8">
-        <!-- Collez votre lien Instagram ici -->
-        <a href="#instagram" target="_blank" rel="noopener"
-           class="group bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 hover:shadow-md transition flex flex-col items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-obsidian-900 flex items-center justify-center text-champagne-400 group-hover:scale-105 transition">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-            </svg>
-          </div>
-          <div>
-            <div class="text-base font-extrabold text-obsidian-900">Instagram</div>
-            <div class="text-xs text-neutral-500 mt-0.5">Photos, réussites &amp; stories</div>
-          </div>
+        <a href="#instagram" target="_blank" rel="noopener" class="group bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 hover:shadow-md transition flex flex-col items-center gap-3">
+          <div class="text-base font-extrabold text-obsidian-900">Instagram</div>
+          <div class="text-xs text-neutral-500">Photos, réussites &amp; stories</div>
         </a>
-
-        <!-- Collez votre lien TikTok ici -->
-        <a href="#tiktok" target="_blank" rel="noopener"
-           class="group bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 hover:shadow-md transition flex flex-col items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-obsidian-900 flex items-center justify-center text-champagne-400 group-hover:scale-105 transition">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.73a8.19 8.19 0 004.76 1.52V6.8a4.84 4.84 0 01-1-.11z"/>
-            </svg>
-          </div>
-          <div>
-            <div class="text-base font-extrabold text-obsidian-900">TikTok</div>
-            <div class="text-xs text-neutral-500 mt-0.5">Astuces conduite &amp; vidéos courtes</div>
-          </div>
+        <a href="#tiktok" target="_blank" rel="noopener" class="group bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 hover:shadow-md transition flex flex-col items-center gap-3">
+          <div class="text-base font-extrabold text-obsidian-900">TikTok</div>
+          <div class="text-xs text-neutral-500">Astuces conduite &amp; vidéos courtes</div>
         </a>
-
-        <!-- Collez votre lien Facebook ici -->
-        <a href="#facebook" target="_blank" rel="noopener"
-           class="group bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 hover:shadow-md transition flex flex-col items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-obsidian-900 flex items-center justify-center text-champagne-400 group-hover:scale-105 transition">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
-            </svg>
-          </div>
-          <div>
-            <div class="text-base font-extrabold text-obsidian-900">Facebook</div>
-            <div class="text-xs text-neutral-500 mt-0.5">Actualités &amp; inscriptions</div>
-          </div>
+        <a href="#facebook" target="_blank" rel="noopener" class="group bg-ivory rounded-3xl p-6 border border-neutral-200 shadow-sm hover:border-champagne-500 hover:shadow-md transition flex flex-col items-center gap-3">
+          <div class="text-base font-extrabold text-obsidian-900">Facebook</div>
+          <div class="text-xs text-neutral-500">Actualités &amp; inscriptions</div>
         </a>
       </div>
     </div>
@@ -1022,52 +919,19 @@
   <!-- FOOTER -->
   <footer class="dark-gradient text-neutral-300 py-10 border-t border-champagne-500/25">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
-      <div class="text-lg font-extrabold text-white tracking-tight">
-        GROUPE AUTO ÉCOLE <span class="text-champagne-500">WALILI</span>
-      </div>
-      <p class="text-[11px] uppercase tracking-widest text-champagne-400 font-semibold">
-        Confiance • Maîtrise • Réussite
-      </p>
+      <div class="text-lg font-extrabold text-white tracking-tight">GROUPE AUTO ÉCOLE <span class="text-champagne-500">WALILI</span></div>
+      <p class="text-[11px] uppercase tracking-widest text-champagne-400 font-semibold">Confiance • Maîtrise • Réussite</p>
       <p class="text-xs text-neutral-400">Meknès (Mansour Chehdia) • Zegotta Centre • Jorf El Melha</p>
       <p class="text-xs text-neutral-300 leading-relaxed">
         <strong class="text-champagne-400">Horaires :</strong> Lun – Ven : 09:00 – 13:00 | 15:00 – 18:30 &nbsp;•&nbsp; Sam : 09:00 – 13:00 &nbsp;•&nbsp; Dim : Fermé
       </p>
-
-      <!-- Compact Footer Social Bar -->
-      <div class="flex items-center justify-center gap-3 pt-2">
-        <a href="#instagram" target="_blank" rel="noopener" aria-label="Instagram"
-           class="w-9 h-9 rounded-full bg-white/10 hover:bg-champagne-500/20 hover:text-champagne-400 text-neutral-200 flex items-center justify-center transition">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-          </svg>
-        </a>
-        <a href="#tiktok" target="_blank" rel="noopener" aria-label="TikTok"
-           class="w-9 h-9 rounded-full bg-white/10 hover:bg-champagne-500/20 hover:text-champagne-400 text-neutral-200 flex items-center justify-center transition">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.73a8.19 8.19 0 004.76 1.52V6.8a4.84 4.84 0 01-1-.11z"/>
-          </svg>
-        </a>
-        <a href="#facebook" target="_blank" rel="noopener" aria-label="Facebook"
-           class="w-9 h-9 rounded-full bg-white/10 hover:bg-champagne-500/20 hover:text-champagne-400 text-neutral-200 flex items-center justify-center transition">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
-          </svg>
-        </a>
-      </div>
-
       <p class="text-[11px] text-neutral-500 pt-2">© 2026 Groupe Auto École Walili. Tous droits réservés.</p>
     </div>
   </footer>
 
-  <!-- =========================================================
-       FLOATING WHATSAPP BUTTON (BOTTOM-RIGHT WITH PULSE)
-       ========================================================= -->
+  <!-- FLOATING WHATSAPP BUTTON -->
   <a href="https://wa.me/212638467805?text=Bonjour%20Groupe%20Auto%20%C3%89cole%20Walili%2C%20je%20souhaite%20des%20informations%20pour%20m'inscrire."
-     target="_blank"
-     rel="noopener"
-     aria-label="Contacter Groupe Auto École Walili sur WhatsApp"
+     target="_blank" rel="noopener" aria-label="Contacter Groupe Auto École Walili sur WhatsApp"
      class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-wa-500 hover:bg-wa-600 text-white shadow-2xl flex items-center justify-center transition-transform hover:scale-110">
     <span class="absolute inline-flex h-full w-full rounded-full bg-wa-500 opacity-40 animate-ping"></span>
     <svg class="relative w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -1079,7 +943,7 @@
        JAVASCRIPT LOGIC
        ========================================================= -->
   <script>
-    // 0. Smart Image Loader (case-insensitive extensions + filename)
+    // 0. Smart Image Loader (case-insensitive probe via new Image())
     document.querySelectorAll('img[data-smart-img]').forEach((img) => {
       const base = img.dataset.smartImg;
       const exts = (img.dataset.exts || 'jpg,jpeg,png,webp').split(',');
@@ -1097,17 +961,26 @@
         });
       }
 
-      let index = 0;
-      function tryNext() {
-        if (index >= candidates.length) {
+      let i = 0;
+      function testNext() {
+        if (i >= candidates.length) {
           img.style.display = 'none';
           return;
         }
-        img.src = candidates[index++];
+        const url = candidates[i++];
+        const probe = new Image();
+        probe.onload = () => {
+          img.src = url;
+          img.style.display = 'block';
+        };
+        probe.onerror = () => {
+          console.warn('Missing image candidate:', url);
+          testNext();
+        };
+        probe.src = url;
       }
 
-      img.addEventListener('error', tryNext);
-      tryNext();
+      testNext();
     });
 
     // 1. Mobile Menu Toggle
@@ -1134,9 +1007,7 @@
         badge: 'Agence Régionale',
         name: 'Zegotta Centre – Sidi Kacem',
         address: 'Centre de Zegotta, route principale, Sidi Kacem',
-        phones: [
-          { display: '0620 091 202', raw: '212620091202' }
-        ],
+        phones: [{ display: '0620 091 202', raw: '212620091202' }],
         primaryWa: '212620091202',
         hours: '<div>Lun – Ven : 09:00 – 13:00 | 15:00 – 18:30</div><div>Sam : 09:00 – 13:00</div><div class="text-neutral-500 font-semibold">Dim : Fermé</div>',
         mapQuery: 'Zegotta Sidi Kacem Maroc'
@@ -1145,9 +1016,7 @@
         badge: 'Agence Régionale',
         name: 'Jorf El Melha – Sidi Kacem',
         address: 'Centre-ville de Jorf El Melha, Sidi Kacem',
-        phones: [
-          { display: '0620 091 202', raw: '212620091202' }
-        ],
+        phones: [{ display: '0620 091 202', raw: '212620091202' }],
         primaryWa: '212620091202',
         hours: '<div>Lun – Ven : 09:00 – 13:00 | 15:00 – 18:30</div><div>Sam : 09:00 – 13:00</div><div class="text-neutral-500 font-semibold">Dim : Fermé</div>',
         mapQuery: 'Jorf El Melha Sidi Kacem Maroc'
@@ -1158,7 +1027,6 @@
     agencyTabs.forEach(tab => {
       tab.addEventListener('click', () => {
         const data = agencies[tab.dataset.agency];
-
         agencyTabs.forEach(t => {
           t.classList.remove('bg-obsidian-900', 'text-champagne-400', 'border-obsidian-900', 'shadow-sm', 'font-bold');
           t.classList.add('bg-ivory', 'text-obsidian-900', 'border-neutral-200', 'font-semibold');
@@ -1171,8 +1039,7 @@
         document.getElementById('agencyAddress').querySelector('span').textContent = data.address;
         document.getElementById('agencyHours').innerHTML = data.hours;
 
-        const phoneList = document.getElementById('agencyPhoneList');
-        phoneList.innerHTML = data.phones
+        document.getElementById('agencyPhoneList').innerHTML = data.phones
           .map(p => `<a href="tel:+${p.raw}" class="block hover:text-champagne-600 transition">${p.display}</a>`)
           .join('');
 
@@ -1219,10 +1086,7 @@
       }
     ];
 
-    let currentQ = 0;
-    let score = 0;
-    let answered = false;
-
+    let currentQ = 0, score = 0, answered = false;
     const quizQuestion = document.getElementById('quizQuestion');
     const quizOptions = document.getElementById('quizOptions');
     const quizFeedback = document.getElementById('quizFeedback');
@@ -1258,14 +1122,12 @@
       answered = true;
       const q = quizData[currentQ];
       const allBtns = quizOptions.querySelectorAll('button');
-
       allBtns.forEach((b, i) => {
         b.disabled = true;
         if (i === q.answer) {
           b.className = 'w-full text-left px-5 py-3.5 rounded-2xl border border-emerald-500 bg-emerald-50 text-sm font-bold text-emerald-900';
         }
       });
-
       if (idx === q.answer) {
         score++;
         quizScoreLive.textContent = `Score : ${score}`;
@@ -1276,7 +1138,6 @@
         quizFeedback.className = 'mt-5 p-4 rounded-2xl text-sm font-medium bg-red-50 text-red-900 border border-red-200';
         quizFeedback.textContent = `Incorrect. ${q.explanation}`;
       }
-
       quizNextBtn.textContent = currentQ < quizData.length - 1 ? 'Question suivante →' : 'Voir mon score';
       quizNextBtn.classList.remove('hidden');
     }
@@ -1297,14 +1158,12 @@
     });
 
     document.getElementById('quizRestartBtn').addEventListener('click', () => {
-      currentQ = 0;
-      score = 0;
+      currentQ = 0; score = 0;
       quizScoreLive.textContent = 'Score : 0';
       quizResult.classList.add('hidden');
       quizContent.classList.remove('hidden');
       renderQuestion();
     });
-
     renderQuestion();
 
     // 4. Compact Devis Gratuit WhatsApp Form
@@ -1315,7 +1174,6 @@
       const [waNumber, agencyName] = document.getElementById('agencySelect').value.split('|');
       const category = document.getElementById('categorySelect').value;
       const message = document.getElementById('devisMessage').value.trim();
-
       const lines = [
         `Bonjour Groupe Auto École Walili,`,
         `Je souhaite un devis gratuit :`,
@@ -1324,10 +1182,7 @@
         `• Agence : ${agencyName}`,
         `• Permis souhaité : ${category}`
       ];
-      if (message) {
-        lines.push(`• Message : ${message}`);
-      }
-
+      if (message) lines.push(`• Message : ${message}`);
       window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
     });
 
@@ -1362,7 +1217,7 @@
         checklistStatusMsg.textContent = 'Bravo ! Votre dossier est complet. Vous pouvez passer en agence ou nous contacter sur WhatsApp.';
         checklistStatusMsg.className = 'text-xs font-bold text-emerald-700 text-center mt-5';
       } else {
-        checklistStatusMsg.textContent = 'Besoin d\'aide pour une pièce ? Notre équipe vous accompagne gratuitement sur WhatsApp.';
+        checklistStatusMsg.textContent = "Besoin d'aide pour une pièce ? Notre équipe vous accompagne gratuitement sur WhatsApp.";
         checklistStatusMsg.className = 'text-xs text-neutral-500 text-center mt-5';
       }
     }
@@ -1375,8 +1230,6 @@
         const content = toggle.nextElementSibling;
         const icon = toggle.querySelector('.faq-icon');
         const isOpen = !content.classList.contains('hidden');
-
-        // Close all other items
         faqToggles.forEach(other => {
           if (other !== toggle) {
             other.setAttribute('aria-expanded', 'false');
@@ -1385,7 +1238,6 @@
             other.querySelector('.faq-icon').classList.remove('rotate-45');
           }
         });
-
         if (isOpen) {
           toggle.setAttribute('aria-expanded', 'false');
           content.classList.add('hidden');
@@ -1402,5 +1254,3 @@
   </script>
 </body>
 </html>
-
-Ghadi t7t l-fichier index.html w 7dah dossier assets/ fih tswar (logo, hero, voiture, formation, moto, camion), w ghadi ykhdmo m3ak b-kull l-extensions o b-juj 7rouf.
